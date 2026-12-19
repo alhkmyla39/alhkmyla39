@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Audiowide&amp;size=23&amp;color=14B8A6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;duration=3300&amp;pause=950&amp;lines=Software%20Engineering%20%40%20Taylor%E2%80%99s%3BFull-stack%20development%20and%20applied%20AI%3BBuilding%20Thakerli%3BInternship%20window%20%C2%B7%20Apr%E2%80%93Aug%202027" alt="Software Engineering at Taylor’s. Full-stack development and applied AI. Building Thakerli. Internship window April to August 2027." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Audiowide&amp;size=23&amp;color=14B8A6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;duration=3300&amp;pause=950&amp;lines=Software%20Engineering%20%40%20Taylor%E2%80%99s%3BFull-stack%20development%20and%20applied%20AI%3BCreator%20of%20Thakerli%3BInternship%20window%20%C2%B7%20Apr%E2%80%93Aug%202027" alt="Software Engineering at Taylor’s. Full-stack development and applied AI. Creator of Thakerli. Internship window April to August 2027." />
 </p>
 
 <p align="center">
@@ -65,10 +65,10 @@ I’m learning how to integrate language models into applications and how to des
 ## Education
 
 **Bachelor of Software Engineering (Honours)**<br>
-🇲🇾 Taylor’s University, Selangor, Malaysia
+Taylor’s University, Selangor, Malaysia
 
 **BSc (Hons) Computer Science · Dual Award**<br>
-🇬🇧 University of the West of England (UWE Bristol), UK
+University of the West of England (UWE Bristol), UK
 
 September 2024 – August 2027 (expected)
 
@@ -92,21 +92,14 @@ September 2024 – August 2027 (expected)
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="30" /></a> <a href="https://dev.java/"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java" title="Java" width="30" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="30" /></a> <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="30" /></a><br>Python, Java, JavaScript, TypeScript, SQL |
-| **Frontend** | <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="30" /></a> <a href="https://html.spec.whatwg.org/"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" title="HTML" width="30" /></a> <a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" title="CSS" width="30" /></a> <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" title="Tailwind CSS" width="30" height="30" /></a> <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="30" height="30" /></a><br>React, HTML, CSS, Tailwind CSS, Vite, React Router, i18next |
-| **Backend** | <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" width="30" /></a> <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" width="30" /></a> <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express&amp;theme=dark" alt="Express" title="Express" width="30" height="30" /></a><br>FastAPI, Node.js, Express, Pydantic, SQLAlchemy |
-| **Databases** | <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" width="30" /></a> <a href="https://sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" width="30" /></a> <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" width="30" /></a><br>PostgreSQL, SQLite, MySQL, Alembic |
-| **AI & retrieval** | <a href="https://huggingface.co/"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" title="Hugging Face" width="30" height="30" /></a><br>Groq, Hugging Face Transformers, multilingual embeddings, hybrid search, retrieval-augmented generation (RAG) |
-| **Testing & quality** | <a href="https://playwright.dev/"><img src="./assets/icons/playwright.svg" alt="Playwright" title="Playwright" width="30" height="30" /></a> <a href="https://junit.org/"><img src="./assets/icons/junit.svg" alt="JUnit" title="JUnit" width="30" height="30" /></a> <a href="https://vitest.dev/"><img src="https://skillicons.dev/icons?i=vitest&amp;theme=dark" alt="Vitest" title="Vitest" width="30" height="30" /></a><br>Playwright, JUnit, pytest, Vitest, Supertest, axe, Ruff |
-| **Cloud & deployment** | <a href="https://render.com/"><img src="./assets/icons/render.svg" alt="Render" title="Render" width="30" height="30" /></a> <a href="https://neon.com/"><img src="./assets/icons/neon.svg" alt="Neon" title="Neon" width="30" height="30" /></a> <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="30" height="30" /></a> <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" alt="GitHub Actions" title="GitHub Actions" width="30" height="30" /></a> <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Vercel" title="Vercel" width="30" height="30" /></a><br>Render, Neon, Supabase, GitHub Actions, Vercel |
-| **Developer tools** | <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" width="30" /></a> <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" width="30" /></a> <a href="https://maven.apache.org/"><img src="https://skillicons.dev/icons?i=maven&amp;theme=dark" alt="Apache Maven" width="30" /></a> <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" alt="Figma" width="30" /></a> <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" width="30" /></a> <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" alt="Visual Studio Code" width="30" /></a><br>Git, GitHub, Apache Maven, Figma, Linux, Visual Studio Code |
-
-I also use JavaFX for desktop applications and Hadoop, Hive, and Spark SQL in coursework.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Applied%20AI-Source%20citations-10B981?style=flat-square&amp;labelColor=0A1410" alt="Applied AI with source citations" />
-  <img src="https://img.shields.io/badge/Backend-REST%20APIs-14B8A6?style=flat-square&amp;labelColor=0A1410" alt="Backend development with REST APIs" />
-</p>
+| **Languages** | <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="34" /></a> <a href="https://dev.java/"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java" title="Java" width="34" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="34" /></a> <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="34" /></a> |
+| **Frontend** | <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="34" /></a> <a href="https://html.spec.whatwg.org/"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" title="HTML" width="34" /></a> <a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" title="CSS" width="34" /></a> <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" title="Tailwind CSS" width="34" height="34" /></a> <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="34" height="34" /></a> <a href="https://reactrouter.com/"><img src="https://cdn.simpleicons.org/reactrouter/EA384C" alt="React Router" title="React Router" width="34" height="34" /></a> <a href="https://www.i18next.com/"><img src="https://cdn.simpleicons.org/i18next/26A69A" alt="i18next" title="i18next" width="34" height="34" /></a> |
+| **Backend** | <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="34" /></a> <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" title="Node.js" width="34" /></a> <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express&amp;theme=dark" alt="Express" title="Express" width="34" height="34" /></a> <a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/E92063" alt="Pydantic" title="Pydantic" width="34" height="34" /></a> <a href="https://www.sqlalchemy.org/"><img src="https://cdn.simpleicons.org/sqlalchemy/D04A43" alt="SQLAlchemy" title="SQLAlchemy" width="34" height="34" /></a> |
+| **Databases** | <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" title="PostgreSQL" width="34" /></a> <a href="https://sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" title="SQLite" width="34" /></a> <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" title="MySQL" width="34" /></a> |
+| **AI & retrieval** | <a href="https://groq.com/"><img src="https://www.google.com/s2/favicons?domain=groq.com&amp;sz=64" alt="Groq" title="Groq" width="34" height="34" /></a> |
+| **Testing & quality** | <a href="https://playwright.dev/"><img src="./assets/icons/playwright.svg" alt="Playwright" title="Playwright" width="34" height="34" /></a> <a href="https://junit.org/"><img src="./assets/icons/junit.svg" alt="JUnit" title="JUnit" width="34" height="34" /></a> <a href="https://vitest.dev/"><img src="https://skillicons.dev/icons?i=vitest&amp;theme=dark" alt="Vitest" title="Vitest" width="34" height="34" /></a> <a href="https://docs.pytest.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="34" height="34" /></a> <a href="https://docs.astral.sh/ruff/"><img src="https://cdn.simpleicons.org/ruff/3C78B2" alt="Ruff" title="Ruff" width="34" height="34" /></a> |
+| **Cloud & deployment** | <a href="https://render.com/"><img src="./assets/icons/render.svg" alt="Render" title="Render" width="34" height="34" /></a> <a href="https://neon.com/"><img src="./assets/icons/neon.svg" alt="Neon" title="Neon" width="34" height="34" /></a> <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="34" height="34" /></a> <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" alt="GitHub Actions" title="GitHub Actions" width="34" height="34" /></a> <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Vercel" title="Vercel" width="34" height="34" /></a> |
+| **Developer tools** | <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" title="Git" width="34" /></a> <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="34" /></a> <a href="https://maven.apache.org/"><img src="https://skillicons.dev/icons?i=maven&amp;theme=dark" alt="Apache Maven" title="Apache Maven" width="34" /></a> <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" alt="Figma" title="Figma" width="34" /></a> <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" title="Linux" width="34" /></a> <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" alt="Visual Studio Code" title="Visual Studio Code" width="34" /></a> |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0%3A0F766E%2C52%3A10B981%2C100%3A14B8A6" alt="" width="100%" />
 
@@ -114,14 +107,14 @@ I also use JavaFX for desktop applications and Hadoop, Hive, and Spark SQL in co
 
 | Engineering focus | What I work on |
 | --- | --- |
-| 🌐 **Full-stack development** | I build responsive interfaces that switch between Arabic and English, including right-to-left layouts. |
-| ⚙️ **Backend engineering** | I build REST APIs with FastAPI and Express, validate requests, and control which records each user can access. |
-| 🗄️ **Database engineering** | I model relationships in PostgreSQL and use Alembic to track schema changes. |
-| 🧠 **Applied AI** | I combine keyword search with multilingual embeddings and check citations against the retrieved passages. |
-| 🧪 **Software testing** | I test individual functions, API behaviour, and complete user journeys, including accessibility checks in both languages. |
-| 🏗️ **Software architecture** | I use UML and object-oriented design patterns to define how components work together. |
-| 🚀 **DevOps & delivery** | I run automated tests in GitHub Actions and deploy web apps on Render and Vercel. |
-| 📊 **Data engineering** | I use Hadoop, Hive, and Spark SQL to process and analyse datasets in university coursework. |
+| **Full-stack development** | I build responsive interfaces that switch between Arabic and English, including right-to-left layouts. |
+| **Backend engineering** | I build REST APIs with FastAPI and Express, validate requests, and control which records each user can access. |
+| **Database engineering** | I model relationships in PostgreSQL and use Alembic to track schema changes. |
+| **Applied AI** | I combine keyword search with multilingual embeddings and check citations against the retrieved passages. |
+| **Software testing** | I test individual functions, API behaviour, and complete user journeys, including accessibility checks in both languages. |
+| **Software architecture** | I use UML and object-oriented design patterns to define how components work together. |
+| **DevOps & delivery** | I run automated tests in GitHub Actions and deploy web apps on Render and Vercel. |
+| **Data engineering** | I use Hadoop, Hive, and Spark SQL to process and analyse datasets in university coursework. |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0%3A0F766E%2C52%3A10B981%2C100%3A14B8A6" alt="" width="100%" />
 
@@ -129,29 +122,29 @@ I also use JavaFX for desktop applications and Hadoop, Hive, and Spark SQL in co
 
 | Project | Description | Tech stack |
 | --- | --- | --- |
-| **[Thakerli · ذاكرلي](https://github.com/alhkmyla39/thakerli-explaintion#readme)**<br>Independent developer<br>[Live site](https://thakerli.tech/) | An Arabic and English AI study assistant that helps students learn from their own text and PDF notes. Students can ask questions, follow cited excerpts back to the original material, and generate quizzes and flashcards. I built the application’s study workflows, including saved practice, timed quizzes, mistake review, and learning progress tracking. | Python · FastAPI · HTML · CSS · JavaScript · SQLite · PostgreSQL · Groq · pytest · GitHub Actions |
+| **[Thakerli · ذاكرلي](https://github.com/alhkmyla39/thakerli-explaintion#readme)**<br>Independent developer | I built an Arabic and English study assistant that answered questions using students’ notes and linked each answer to the original passage. I also developed timed quizzes, flashcards, and a review system for missed questions. | Python · FastAPI · HTML · CSS · JavaScript · SQLite · PostgreSQL · Groq · pytest · GitHub Actions |
 | **CollabWisely**<br>Information Retrieval & Evaluation<br>Taylor’s team capstone · In progress | An AI collaboration workspace being designed to connect team documents, chat, tasks, and agent proposals with owner approvals. I design document and chat ingestion, hybrid retrieval, and source citations. My evaluation plan includes a 50-question retrieval benchmark and a System Usability Scale study, coordinated with teammates responsible for the frontend, backend, orchestration, and governance. | Planned stack · Python · FastAPI · PostgreSQL · pgvector · LangGraph |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=3&amp;color=0%3A0F766E%2C52%3A10B981%2C100%3A14B8A6" alt="" width="100%" />
 
 ## Experience
 
-### 💻 Independent Software Developer
+### Independent Software Developer
 *Personal projects · Ongoing*
 
-- Built and deployed [Thakerli](https://thakerli.tech/), a bilingual study app that lets students check AI answers against their own notes.
+- Built 35 API endpoints for Thakerli and automated 113 tests with pytest and GitHub Actions.
 - Built parent and child accounts for **Ulfati**, with separate permissions for submitting tasks, approving them, and redeeming rewards.
 - Combined keyword search and multilingual embeddings in **Ya Rafiq** so students can ask questions in Arabic or English and open the official passage behind each answer.
 - Use pytest and Playwright to check API behaviour and browser workflows in GitHub Actions.
 
-### 🎓 Software Engineering Student · Taylor’s University
+### Software Engineering Student · Taylor’s University
 *Selangor, Malaysia · September 2024 – present*
 
 - Led group assignments across 14 modules, including Software Testing and Software Project Management.
 - Applied UML, design patterns, and unit testing in Java coursework.
 - Design and evaluate document retrieval for **CollabWisely**, a five-person capstone project. I’m preparing 50 questions to test whether the system finds the right sources.
 
-### 💼 Internship Availability
+### Internship Availability
 
 I’m looking for a **16-week software engineering internship** from **19 April to 6 August 2027**.
 
@@ -163,8 +156,7 @@ I’m looking for a **16-week software engineering internship** from **19 April 
 <table>
 <tr><th>Recognition</th><th>Details</th></tr>
 <tr><td>Dean’s List</td><td>February 2025 and February 2026 · Taylor’s University</td></tr>
-<tr><td>Independent development</td><td>Built and deployed <a href="https://thakerli.tech/">Thakerli</a>, with 113 automated tests</td></tr>
-<tr><td>Academic project work</td><td>Completed software construction and data processing coursework</td></tr>
+<tr><td>Software Testing</td><td>Led the group assignment and scored 27/30 in Software Testing at Taylor’s University</td></tr>
 </table>
 </div>
 
@@ -224,7 +216,8 @@ learning:
   - FastAPI and relational database design
   - LLM integration with Groq
 building:
-  - Thakerli, a bilingual study assistant
+  - Ulfati, a bilingual family app
+  - Ya Rafiq, a student guide for Malaysia
 exploring:
   - AgenticRental architecture
   - Applied AI for study and business reporting
