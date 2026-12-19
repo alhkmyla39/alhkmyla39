@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Audiowide&amp;size=23&amp;color=14B8A6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;duration=3300&amp;pause=950&amp;lines=Software%20Engineering%20%40%20Taylor%E2%80%99s%3BFull-stack%20development%20and%20applied%20AI%3BBuilding%20Thakerli%20and%20Maalivo%3BInternship%20window%20%C2%B7%20Apr%E2%80%93Aug%202027" alt="Software Engineering at Taylor’s. Full-stack development and applied AI. Building Thakerli and Maalivo. Internship window April to August 2027." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Audiowide&amp;size=23&amp;color=14B8A6&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;duration=3300&amp;pause=950&amp;lines=Software%20Engineering%20%40%20Taylor%E2%80%99s%3BFull-stack%20development%20and%20applied%20AI%3BBuilding%20Thakerli%3BInternship%20window%20%C2%B7%20Apr%E2%80%93Aug%202027" alt="Software Engineering at Taylor’s. Full-stack development and applied AI. Building Thakerli. Internship window April to August 2027." />
 </p>
 
 <p align="center">
@@ -124,7 +124,6 @@ I also use SQL for relational databases, JavaFX for desktop coursework, and Hado
 | Project | Description | Tech stack |
 | --- | --- | --- |
 | **[Thakerli · ذاكرلي](https://github.com/alhkmyla39/thakerli-explaintion#readme)**<br>Independent developer<br>[Live site](https://thakerli.tech/) | An Arabic and English AI study assistant that helps students learn from their own text and PDF notes. Students can ask questions, follow cited excerpts back to the original material, and generate quizzes and flashcards. I built the application’s study workflows, including saved practice, timed quizzes, mistake review, and learning progress tracking. | Python · FastAPI · HTML · CSS · JavaScript · SQLite · PostgreSQL · Groq · pytest · GitHub Actions |
-| **[Maalivo · ماليفو](https://github.com/alhkmyla39/maalivo-explaintion#readme)**<br>Independent developer<br>In development | A bilingual retail analytics platform that turns spreadsheet and CSV reports into sales dashboards. The import workflow detects fields for review, validates records, checks duplicate transactions, and reconciles monthly summaries with detailed sales data before publication. I built the reporting workflows and tested analytics journeys with Playwright, with a focus on keeping KPI figures traceable to their source reports. | Python · FastAPI · React · TypeScript · SQLite · Playwright |
 | **[StaleGuard](https://github.com/6rzan/StaleGuard#readme)**<br>Frontend developer<br>Global AI Hackathon · Team project | An AI answer verification tool that identifies time-sensitive claims, checks them against web sources, and displays freshness scores with supporting evidence. Users can review claims and compare a corrected answer with the original. I owned the responsive React and TypeScript interface for claim review and results on desktop and mobile, as part of the hackathon team. | React · TypeScript · Vite · Python · FastAPI · SQLite · Bifrost · Groq · Tavily |
 | **CollabWisely**<br>Information Retrieval & Evaluation<br>Taylor’s team capstone · In progress | An AI collaboration workspace being designed to connect team documents, chat, tasks, and agent proposals with owner approvals. I design document and chat ingestion, hybrid retrieval, and source citations. My evaluation plan includes a 50-question retrieval benchmark and a System Usability Scale study, coordinated with teammates responsible for the frontend, backend, orchestration, and governance. | Planned stack · Python · FastAPI · PostgreSQL · pgvector · LangGraph |
 
@@ -224,7 +223,6 @@ learning:
   - LLM integration with Groq
 building:
   - Thakerli, a bilingual study assistant
-  - Maalivo, a retail reporting prototype
 exploring:
   - AgenticRental architecture
   - Applied AI for study and business reporting
